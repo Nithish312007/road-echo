@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.venv/\nvenv/\n.env\n*.pt\n*.mp4\n*.avi\n*.mov\noutputs/*\n!outputs/.gitkeep\n.vscode/\n.idea/\n
